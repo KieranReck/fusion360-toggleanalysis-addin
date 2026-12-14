@@ -3,9 +3,9 @@
 	"type":	"addin",
 	"author":	"KieranReck",
 	"description":	{
-		"":	"Toggles the visibility of the Analysis folder in the browser so that you can add that functionality to a keyboard shortcut"
+		"":	"Toggles the visibility of the Analysis folder in the browser, and cycles through your section views, so that you can add that functionality to keyboard shortcuts"
 	},
-	"version":	"1.0.0",
+	"version":	"2.0.0",
 	"runOnStartup":	false,
 	"supportedOS":	"windows|mac",
 	"editEnabled":	true,
