@@ -4,6 +4,7 @@
    <img src="./ToggleAnalysis/AddInIcon.svg" alt="Icon" height="200">
 
    [DemoVideo.webm](https://github.com/user-attachments/assets/28c17b41-cbbd-4aa5-965e-216a2837a69f)
+   
    ^Video is of version 1.0.0 and missing the Cycle Section View button, but you get the idea!
 
    ## Overview
